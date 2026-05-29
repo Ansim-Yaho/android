@@ -1,0 +1,19 @@
+{
+  "feature_order": [
+    "accel_x",
+    "accel_y",
+    "accel_z",
+    "gyro_x",
+    "gyro_y",
+    "gyro_z",
+    "accel_norm",
+    "gyro_norm"
+  ],
+  "input_shape": [
+    1,
+    100,
+    8
+  ],
+  "target_hz": 20,
+  "window_seconds": 5
+}

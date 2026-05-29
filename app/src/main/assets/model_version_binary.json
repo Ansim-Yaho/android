@@ -1,0 +1,63 @@
+{
+  "model_name": "safehighway_sensor8_binary_gru",
+  "model_version": "0.2.0-binary-risk",
+  "status": "mvp_candidate",
+  "input_shape": [
+    1,
+    100,
+    8
+  ],
+  "labels": [
+    "NORMAL",
+    "RISK_PATTERN"
+  ],
+  "feature_order": [
+    "accel_x",
+    "accel_y",
+    "accel_z",
+    "gyro_x",
+    "gyro_y",
+    "gyro_z",
+    "accel_norm",
+    "gyro_norm"
+  ],
+  "window_seconds": 5,
+  "target_hz": 20,
+  "normalization": "train_split_standard_scaling",
+  "recommended_threshold": 0.75,
+  "alert_policy": {
+    "ema_alpha": 0.2,
+    "min_risk_windows": 4,
+    "risk_window_count": 5,
+    "cooldown_seconds": 180,
+    "min_interval_between_voice_alerts_seconds": 300
+  },
+  "deployment": "android_assets_app_update",
+  "default_runtime_mode": "SILENT",
+  "max_recommended_alert_level": "SOFT_NOTICE",
+  "strong_alert_enabled": false,
+  "reason": "Current model is trained only on public UAH supervised data and has limited field validation.",
+  "soft_notice_enabled": true,
+  "post_drive_report_enabled": true,
+  "selected_policy": {
+    "policy_status": "SILENT_MODE_RECOMMENDED",
+    "reason": [
+      "No policy met alerts_per_hour <= 3.0, false_alerts_per_hour <= 1.0, and alert_precision >= 0.65",
+      "Model should be used for score logging and post-drive report only"
+    ],
+    "recommended_android_mode": "silent_score_logging",
+    "threshold": 0.75,
+    "ema_alpha": 0.2,
+    "risk_window_count": 5,
+    "min_risk_windows": 4,
+    "cooldown_seconds": 180,
+    "min_interval_between_voice_alerts_seconds": 300,
+    "alerts_per_hour": 0.8579599618684463,
+    "false_alerts_per_hour": 0.8579599618684463,
+    "true_alerts_per_hour": 0.0,
+    "alert_precision": 0.0,
+    "alert_recall": 0.0,
+    "missed_risk_segments": 1,
+    "average_time_between_alerts": null
+  }
+}

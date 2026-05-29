@@ -1,0 +1,35 @@
+{
+  "labels": [
+    "NORMAL",
+    "RISK_PATTERN"
+  ],
+  "outputs": [
+    {
+      "input_file": "golden_input_001.json",
+      "probabilities": [
+        0.4067365229129791,
+        0.5932635068893433
+      ],
+      "pred_label_id": 1,
+      "risk_probability": 0.5932635068893433
+    },
+    {
+      "input_file": "golden_input_002.json",
+      "probabilities": [
+        0.3898202180862427,
+        0.6101797819137573
+      ],
+      "pred_label_id": 1,
+      "risk_probability": 0.6101797819137573
+    },
+    {
+      "input_file": "golden_input_003.json",
+      "probabilities": [
+        0.23279786109924316,
+        0.7672021389007568
+      ],
+      "pred_label_id": 1,
+      "risk_probability": 0.7672021389007568
+    }
+  ]
+}
